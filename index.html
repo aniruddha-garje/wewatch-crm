@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="wewatch-data" content="aniruddha-garje/wewatch-crm-data">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WeWatch GTM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Kode+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#/triggers"><span class="brand-word">WEWATCH</span><span class="brand-tag">GTM engine</span></a>
+  <nav class="nav-links" id="nav">
+    <a href="#/triggers" data-page="triggers">Triggers</a>
+    <a href="#/prospects" data-page="prospects">Prospects</a>
+    <a href="#/pipeline" data-page="pipeline">Pipeline</a>
+    <a href="#/playbook" data-page="playbook">Playbook</a>
+  </nav>
+  <div class="nav-right"><span class="status" id="status"></span><a class="pill" id="export" href="api/export.csv">Export CSV</a></div>
+</header>
+<main id="app" tabindex="-1"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="online.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
